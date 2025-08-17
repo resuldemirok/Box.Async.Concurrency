@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>Box.Async.Concurrency</PackageId>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <Version>0.1.0</Version>
+    <Authors>Resul Demirok</Authors>
+    <Company>Resul Co</Company>
+    <Description>Box.Async.Concurrency is a simple and useful concurrency library for .NET that provides lightweight asynchronous threads (similar to goroutines) and channel-based communication. It simplifies asynchronous programming with Go-like routine, channel, and select constructs, without the hassle of task and channel details.</Description>
+    <PackageTags>async concurrency channel routine goroutine task actor fiber pipeline parallel</PackageTags>
+    <RepositoryUrl>https://github.com/resuldemirok/Box.Async.Concurrency</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>
